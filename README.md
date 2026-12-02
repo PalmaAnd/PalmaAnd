@@ -44,12 +44,11 @@
 
 ## ✍️ Latest blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [A Long-Overdue Redesign (and a Very Big Cleanup)](https://palma-andre.netlify.app/posts/dev-blog/015-redesign_and_cleanup/) · <sub>Sep 12, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [A Long-Overdue Redesign &lpar;and a Very Big Cleanup&rpar;](https://palma-andre.netlify.app/posts/dev-blog/015-redesign_and_cleanup/) · <sub>Sep 12, 2026</sub>
 - [Major Project Cleanup and Performance Boost](https://palma-andre.netlify.app/posts/dev-blog/014-project_cleanup_and_performance/) · <sub>Aug 13, 2025</sub>
-- [Iliotibial Band Syndrome (ITBS): A Comprehensive Guide for Athletes and Active Individuals](https://palma-andre.netlify.app/posts/others/007-tractus-syndrom/) · <sub>May 24, 2025</sub>
+- [Iliotibial Band Syndrome &lpar;ITBS&rpar;: A Comprehensive Guide for Athletes and Active Individuals](https://palma-andre.netlify.app/posts/others/007-tractus-syndrom/) · <sub>May 24, 2025</sub>
 - [Relational Database Management Systems: Foundations, Functionality, and Future](https://palma-andre.netlify.app/posts/dev-blog/013-relational_dbms/) · <sub>May 12, 2025</sub>
-- [Understanding PGP & GPG: How Encryption Keeps Our Emails Safe](https://palma-andre.netlify.app/posts/dev-blog/012-pgp_gpg/) · <sub>May 6, 2025</sub>
+- [Understanding PGP &amp; GPG: How Encryption Keeps Our Emails Safe](https://palma-andre.netlify.app/posts/dev-blog/012-pgp_gpg/) · <sub>May 6, 2025</sub>
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More on my blog](https://palma-andre.netlify.app/blog)
